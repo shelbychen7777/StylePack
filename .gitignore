@@ -1,0 +1,28 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Local environment secrets
+.env
+.env.*
+
+# StylePack local library & optional reference images (privacy/copyright isolation)
+.styles/
+**/refs/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
